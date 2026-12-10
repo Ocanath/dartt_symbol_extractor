@@ -7,3 +7,6 @@
 [submodule "external/json"]
 	path = external/json
 	url = https://github.com/Ocanath/json
+[submodule "external/ELFIO"]
+	path = external/ELFIO
+	url = https://github.com/Ocanath/ELFIO

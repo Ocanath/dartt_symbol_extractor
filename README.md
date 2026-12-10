@@ -13,7 +13,8 @@ This code currently owns the functionality of DWARF symbol tree extraction as no
 
 ## Library Core
 
-At its core the library should contain utilities for extracting a symbol tree representing from a dwarf. 
+At its core the library should contain utilities for extracting a symbol tree from a dwarf, finding elements by name (stack/iterative depth first search). The core utilities are in ui.cpp/ui.h and elf_parser.cpp/elf_parser.h.
+
 
 ## CLI
 
