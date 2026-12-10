@@ -4,3 +4,6 @@
 [submodule "external/dartt-protocol"]
 	path = external/dartt-protocol
 	url = https://github.com/ocanath/dartt-protocol
+[submodule "external/json"]
+	path = external/json
+	url = https://github.com/Ocanath/json
