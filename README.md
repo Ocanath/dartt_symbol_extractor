@@ -9,18 +9,15 @@ flexibly/dynamically based on the firmware without programmer intervention on ch
 
 ## DARTT Dashboard
 
-This code currently owns the functionality of DWARF symbol tree extraction as non-portable internal functionality. The objective of this project is to extract that functionality into a standalone project with a linkable library core and an (optional, default off) cli tool.
+This code currently owns the functionality of DWARF symbol tree extraction as non-portable internal functionality. The objective of this project is to extract that functionality into a standalone project with a linkable library core. This core will then be used 
+
+Once this project is built and linkable, the dashboard should link it as a submodule and the submoduled dependencies (elfio, json, libdwarf, and dartt-protocol) can be removed from the dashboard parent.
 
 ## Library Core
 
-At its core the library should contain utilities for extracting a symbol tree from a dwarf, finding elements by name (stack/iterative depth first search). The core utilities are in ui.cpp/ui.h and elf_parser.cpp/elf_parser.h.
+At its core the library should create dartt symbol trees, and contain core utilites for working with them. For example, finding elements by property via iterative depth or breadth first search (find by name, find by offset, etc). 
 
-
-## CLI
-
-Minimum functionality of the cli tool is to consume a .elf file (with DWARF information), and output a .json file in dashboard format. 
-
-
+The core utilities from the dashboard software are in ui.cpp/ui.h and elf_parser.cpp/elf_parser.h - but tree creation, traversal, elf parsing and elf content json generation should all be extracted to this core standalone module. 
 
 ## Gtest
 
