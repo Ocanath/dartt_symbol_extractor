@@ -7,3 +7,6 @@
 [submodule "external/ELFIO"]
 	path = external/ELFIO
 	url = https://github.com/Ocanath/ELFIO
+[submodule "external/libdwarf-code"]
+	path = external/libdwarf-code
+	url = https://github.com/ocanath/libdwarf-code/
